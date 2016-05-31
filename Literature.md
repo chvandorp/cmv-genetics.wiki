@@ -4,9 +4,12 @@
 * [Selvaraj et al.](http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-015-1949-7), Complete haplotype phasing of the MHC and KIR loci with targeted HaploSeq, BMC Genmics (2015)
 * [Nelson et al.](http://dx.doi.org/10.1016/j.humimm.2015.05.001), An integrated genotyping approach for HLA and other complex genetic systems, Human Immunology (2015)
 
-# KIR/NK related papers
+# KIR/NK papers
 
-
+* [Alter et al.](http://www.nature.com/nature/journal/v476/n7358/full/nature10237.html), HIV-1 adaptation to NK-cell-mediated immune pressure, Nature (2011)
+* [Holzemer et al.](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001900), Selection of an HLA-C\*03:04-Restricted HIV-1 p24 Gag Sequence Variant Is Associated with Viral Escape from KIR2DL3+ Natural Killer Cells: Data from an Observational Cohort in South Africa, PLOS Med. (2015)
+* [Moesta et al.](http://www.jimmunol.org/content/180/6/3969.long), Synergistic polymorphism at two positions distal to the ligand-binding site makes KIR2DL2 a stronger receptor for HLA-C than KIR2DL3, J. Immunol (2008)
+* [Older Aguilar et al.](http://www.jimmunol.org/content/185/7/4238.long), Coevolution of killer cell Ig-like receptors with HLA-C to become the major variable regulators of human NK cells, J. Immunol. (2010)
 * [Hilton et al.](http://www.jimmunol.org/content/189/3/1418.long), Mutation at positively selected positions in the binding site for HLA-C shows that KIR2DL1 is a more refined but less adaptable NK cell receptor than KIR2DL3, J. Immunol (2012)
 * [Alter et al.](), Differential natural killer cell-mediated inhibition of HIV-1 replication based on distinct KIR/HLA subtypes, JEM (2007)
 * [Alter et al.](), HIV-1 adaptation to NK-cell-mediated immune pressure, Nature (2011)
