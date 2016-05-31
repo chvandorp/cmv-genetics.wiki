@@ -3,3 +3,22 @@
 * [Khakoo and Carrington et al.](http://science.sciencemag.org/content/305/5685/872), HLA and NK Cell Inhibitory Receptor Genes in Resolving Hepatitis C Virus Infection, Science (2004)
 * [Selvaraj et al.](http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-015-1949-7), Complete haplotype phasing of the MHC and KIR loci with targeted HaploSeq, BMC Genmics (2015)
 * [Nelson et al.](http://dx.doi.org/10.1016/j.humimm.2015.05.001), An integrated genotyping approach for HLA and other complex genetic systems, Human Immunology (2015)
+
+# KIR related papers
+
+
+* [Hilton et al.](http://www.jimmunol.org/content/189/3/1418.long), Mutation at positively selected positions in the binding site for HLA-C shows that KIR2DL1 is a more refined but less adaptable NK cell receptor than KIR2DL3, J. Immunol (2012)
+* [Alter et al.](), Differential natural killer cell-mediated inhibition of HIV-1 replication based on distinct KIR/HLA subtypes, JEM (2007)
+* [Alter et al.](), HIV-1 adaptation to NK-cell-mediated immune pressure, Nature (2011)
+* [Martin et al.](), Innate partnership of HLA-B and KIR3DL1 subtypes against HIV-1, Nature genetics (2007)
+* [Gourraud et al.](), Linkage disequilibrium organisation of the human KIR superlocus: implications for KIR data analysis, Immunogenetics (2010)
+* [Guinan et al.](), Signatures of natural selection and coevolution between killer cell immunoglobulin-like receptors (KIR) and HLA class I genes, Genes and Immunity (2010)
+* [Graef et al.](), KIR2DS4 is a product of gene conversion with KIR3DL2 that introduced specificity for HLA-A\*11 while diminishing avidity for HLA-C, JEM (2009)
+* [Yawata et al.](), Roles for HLA and KIR polymorphisms in natural killer cell repertoire selection and modulation of effector function, JEM (2006)
+* [Fadda et al.](), Peptide antagonism as a mechanism for NK cell activation, PNAS (2010)
+* [Lauer et al.](), High resolution analysis of cellular immune responses in resolved and persistent Hepatitis C Virus infection, Gastroenterology (2004)
+* [Neumann-Haefelin et al.](), Analysis of the evolutionary forces in an immunodominant CD8 epitope in Hepatitis V Virus at a population level, Journal of Virology (2008)
+* [Weisch et al.](), Broadly directed virus-specific CD4+ T cell responses are primed during acute hepatitis C infection, but rapidly disappear from human blood with viral persistence, JEM (2012)
+* [Kim et al.](), Spontaneous control of HCV is associated with expression of HLA-B\*57 and preservation of targeted epitopes, Gastroenterology (2010)
+* [Kuniholm et al.](), Specific human leukocyte antigen class I and II alleles associated with hepatitis C virus viremia, Hepatology (2010)
+* [Gendzekhadze et al.](), Co-evolution of KIR2DL3 with HLA-C in a human population retaining minimal essential diversity of KIR and HLA class I ligands, PNAS (2009)
