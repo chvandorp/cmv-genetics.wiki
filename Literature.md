@@ -4,7 +4,6 @@
 
 # Sequencing-related papers
 
-* [Khakoo and Carrington et al.](http://science.sciencemag.org/content/305/5685/872), HLA and NK Cell Inhibitory Receptor Genes in Resolving Hepatitis C Virus Infection, Science (2004)
 * [Selvaraj et al.](http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-015-1949-7), Complete haplotype phasing of the MHC and KIR loci with targeted HaploSeq, BMC Genmics (2015)
 * [Nelson et al.](http://dx.doi.org/10.1016/j.humimm.2015.05.001), An integrated genotyping approach for HLA and other complex genetic systems, Human Immunology (2015)
 
@@ -32,6 +31,7 @@
 * [Weisch et al.](), Broadly directed virus-specific CD4+ T cell responses are primed during acute hepatitis C infection, but rapidly disappear from human blood with viral persistence, JEM (2012)
 * [Kim et al.](), Spontaneous control of HCV is associated with expression of HLA-B\*57 and preservation of targeted epitopes, Gastroenterology (2010)
 * [Kuniholm et al.](), Specific human leukocyte antigen class I and II alleles associated with hepatitis C virus viremia, Hepatology (2010)
+* [Khakoo and Carrington et al.](http://science.sciencemag.org/content/305/5685/872), HLA and NK Cell Inhibitory Receptor Genes in Resolving Hepatitis C Virus Infection, Science (2004)
 
 # HIV papers
 
