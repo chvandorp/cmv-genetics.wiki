@@ -1,3 +1,7 @@
+# CMV
+
+* [Kuparinen et al.](http://www.nature.com/gene/journal/v13/n2/full/gene201171a.html), Genome-wide association study does not reveal major genetic determinants for anti-cytomegalovirus antibody response, Genes and Immunity (2012)
+
 # Sequencing-related papers
 
 * [Khakoo and Carrington et al.](http://science.sciencemag.org/content/305/5685/872), HLA and NK Cell Inhibitory Receptor Genes in Resolving Hepatitis C Virus Infection, Science (2004)
@@ -11,9 +15,9 @@
 * [Moesta et al.](http://www.jimmunol.org/content/180/6/3969.long), Synergistic polymorphism at two positions distal to the ligand-binding site makes KIR2DL2 a stronger receptor for HLA-C than KIR2DL3, J. Immunol (2008)
 * [Older Aguilar et al.](http://www.jimmunol.org/content/185/7/4238.long), Coevolution of killer cell Ig-like receptors with HLA-C to become the major variable regulators of human NK cells, J. Immunol. (2010)
 * [Hilton et al.](http://www.jimmunol.org/content/189/3/1418.long), Mutation at positively selected positions in the binding site for HLA-C shows that KIR2DL1 is a more refined but less adaptable NK cell receptor than KIR2DL3, J. Immunol (2012)
-* [Alter et al.](), Differential natural killer cell-mediated inhibition of HIV-1 replication based on distinct KIR/HLA subtypes, JEM (2007)
-* [Alter et al.](), HIV-1 adaptation to NK-cell-mediated immune pressure, Nature (2011)
-* [Martin et al.](), Innate partnership of HLA-B and KIR3DL1 subtypes against HIV-1, Nature genetics (2007)
+* [Alter et al.](http://jem.rupress.org/content/204/12/3027.long), Differential natural killer cell-mediated inhibition of HIV-1 replication based on distinct KIR/HLA subtypes, JEM (2007)
+* [Alter et al.](http://www.nature.com/nature/journal/v476/n7358/full/nature10237.html), HIV-1 adaptation to NK-cell-mediated immune pressure, Nature (2011)
+* [Martin et al.](http://www.nature.com/ng/journal/v39/n6/full/ng2035.html), Innate partnership of HLA-B and KIR3DL1 subtypes against HIV-1, Nature genetics (2007)
 * [Gourraud et al.](), Linkage disequilibrium organisation of the human KIR superlocus: implications for KIR data analysis, Immunogenetics (2010)
 * [Guinan et al.](), Signatures of natural selection and coevolution between killer cell immunoglobulin-like receptors (KIR) and HLA class I genes, Genes and Immunity (2010)
 * [Graef et al.](), KIR2DS4 is a product of gene conversion with KIR3DL2 that introduced specificity for HLA-A\*11 while diminishing avidity for HLA-C, JEM (2009)
