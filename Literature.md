@@ -36,3 +36,4 @@
 # HIV papers
 
 * [Carlson et al.](http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4100.html), Impact of pre-adapted HIV transmission, Nat. Med. (2016)
+* [Kiepiela et al.](http://www.nature.com/nature/journal/v432/n7018/full/nature03113.html), Dominant influence of HLA-B in mediating the potential co-evolution of HIV and HLA, Science (2004)
