@@ -38,3 +38,7 @@
 * [Carlson et al.](http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4100.html), Impact of pre-adapted HIV transmission, Nat. Med. (2016)
 * [Kiepiela et al.](http://www.nature.com/nature/journal/v432/n7018/full/nature03113.html), Dominant influence of HLA-B in mediating the potential co-evolution of HIV and HLA, Science (2004)
 * [Carlson et al.](http://jvi.asm.org/content/86/9/5230.long), Widespread Impact of HLA Restriction on Immune Control and Escape Pathways of HIV-1, Journal of Virology (2012)
+
+# Statistics
+
+* [Ansari and Didelot](http://dx.doi.org/10.1534/genetics.116.190496), Bayesian Inference of the Evolution of a Phenotype Distribution on a Phylogenetic Tree, Genetics (2016)
