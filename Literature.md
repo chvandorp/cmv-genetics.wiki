@@ -24,7 +24,7 @@
 * [Fadda et al.](http://www.pnas.org/content/107/22/10160.long), Peptide antagonism as a mechanism for NK cell activation, PNAS (2010)
 * [Gendzekhadze et al.](http://www.pnas.org/content/106/44/18692.long), Co-evolution of KIR2DL3 with HLA-C in a human population retaining minimal essential diversity of KIR and HLA class I ligands, PNAS (2009)
 * [Gumperz et al.](http://www.jimmunol.org/content/158/11/5237), Conserved and variable residues within the Bw4 motif of HLA-B make separable contributions to recognition by the NKB1 killer cell-inhibitory receptor, J. Immunol. (1997)
-
+* [Pelak et al.](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001208) Copy Number Variation of KIR Genes Influences HIV-1 Control, PLOS Biology (2011)
 
 # HCV papers
 
