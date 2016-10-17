@@ -23,6 +23,8 @@
 * [Yawata et al.](http://jem.rupress.org/content/203/3/633.long), Roles for HLA and KIR polymorphisms in natural killer cell repertoire selection and modulation of effector function, JEM (2006)
 * [Fadda et al.](http://www.pnas.org/content/107/22/10160.long), Peptide antagonism as a mechanism for NK cell activation, PNAS (2010)
 * [Gendzekhadze et al.](http://www.pnas.org/content/106/44/18692.long), Co-evolution of KIR2DL3 with HLA-C in a human population retaining minimal essential diversity of KIR and HLA class I ligands, PNAS (2009)
+* [Gumperz et al.](http://www.jimmunol.org/content/158/11/5237), Conserved and variable residues within the Bw4 motif of HLA-B make separable contributions to recognition by the NKB1 killer cell-inhibitory receptor, J. Immunol. (1997)
+
 
 # HCV papers
 
