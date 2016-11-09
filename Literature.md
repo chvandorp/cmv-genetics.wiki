@@ -20,13 +20,17 @@
 * [Martin et al.](http://www.nature.com/ng/journal/v39/n6/full/ng2035.html), Innate partnership of HLA-B and KIR3DL1 subtypes against HIV-1, Nature genetics (2007)
 * [Gourraud et al.](https://link.springer.com/article/10.1007/s00251-010-0478-4), Linkage disequilibrium organisation of the human KIR superlocus: implications for KIR data analysis, Immunogenetics (2010)
 * [Guinan et al.](http://www.nature.com/gene/journal/v11/n6/full/gene20109a.html), Signatures of natural selection and coevolution between killer cell immunoglobulin-like receptors (KIR) and HLA class I genes, Genes and Immunity (2010)
-* [Graef et al.](http://jem.rupress.org/content/206/11/2557.long), KIR2DS4 is a product of gene conversion with KIR3DL2 that introduced specificity for HLA-A\*11 while diminishing avidity for HLA-C, JEM (2009)
 * [Yawata et al.](http://jem.rupress.org/content/203/3/633.long), Roles for HLA and KIR polymorphisms in natural killer cell repertoire selection and modulation of effector function, JEM (2006)
 * [Fadda et al.](http://www.pnas.org/content/107/22/10160.long), Peptide antagonism as a mechanism for NK cell activation, PNAS (2010)
 * [Gendzekhadze et al.](http://www.pnas.org/content/106/44/18692.long), Co-evolution of KIR2DL3 with HLA-C in a human population retaining minimal essential diversity of KIR and HLA class I ligands, PNAS (2009)
 * [Gumperz et al.](http://www.jimmunol.org/content/158/11/5237), Conserved and variable residues within the Bw4 motif of HLA-B make separable contributions to recognition by the NKB1 killer cell-inhibitory receptor, J. Immunol. (1997)
 * [Pelak et al.](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001208) Copy Number Variation of KIR Genes Influences HIV-1 Control, PLOS Biology (2011)
 * [Garcia-Beltran et al.](http://www.nature.com/ni/journal/v17/n9/full/ni.3513.html), Open conformers of HLA-F are high-affinity ligands of the activating NK-cell receptor KIR3DS1, Nature Immunology (2016)
+
+## A3/A11 ligand
+
+* [Dohring et al.](https://www.ncbi.nlm.nih.gov/pubmed/8617928), A human killer inhibitory receptor specific for HLA-A1,2, J. Immunol. (1996)
+* [Graef et al.](http://jem.rupress.org/content/206/11/2557.long), KIR2DS4 is a product of gene conversion with KIR3DL2 that introduced specificity for HLA-A\*11 while diminishing avidity for HLA-C, JEM (2009)
 
 # HCV papers
 
