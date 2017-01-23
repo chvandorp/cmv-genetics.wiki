@@ -1,6 +1,7 @@
 # CMV
 
 * [Kuparinen et al.](http://www.nature.com/gene/journal/v13/n2/full/gene201171a.html), Genome-wide association study does not reveal major genetic determinants for anti-cytomegalovirus antibody response, Genes and Immunity (2012)
+* [de Bourcy et al.](http://www.pnas.org/content/early/2017/01/10/1617959114.long), Phylogenetic analysis of the human antibody repertoire reveals quantitative signatures of immune senescence and aging, PNAS (2017)
 
 # Sequencing-related papers
 
