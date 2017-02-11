@@ -8,9 +8,11 @@
 * [Selvaraj et al.](http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-015-1949-7), Complete haplotype phasing of the MHC and KIR loci with targeted HaploSeq, BMC Genmics (2015)
 * [Nelson et al.](http://dx.doi.org/10.1016/j.humimm.2015.05.001), An integrated genotyping approach for HLA and other complex genetic systems, Human Immunology (2015)
 
-## inferring HLA from SNP genotyping
+## inferring HLA / KIR from SNP genotyping
 
 * [Leslie et al.](http://www.cell.com/ajhg/abstract/S0002-9297(07)00007-9), A Statistical Method for Predicting Classical HLA Alleles from SNP Data, AJHG (2008)
+* [Vukcevic et al.](http://www.cell.com/ajhg/abstract/S0002-9297(15)00369-9), Imputation of KIR Types from SNP Variation Data, AJHG (2015)
+
 
 # KIR/NK papers
 
