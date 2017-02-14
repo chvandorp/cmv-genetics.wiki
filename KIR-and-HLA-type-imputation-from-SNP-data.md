@@ -6,7 +6,7 @@ KIR\*IMP uses the random forest model to compute a probability distribution of K
 The SNP types needs to be phased (for instance using [SHAPEIT](https://mathgen.stats.ox.ac.uk/genetics_software/shapeit/shapeit.html) and [duoHMM](https://mathgen.stats.ox.ac.uk/genetics_software/duohmm/duohmm.html)).
 The model is trained on a phased dataset from the UK, that was SNP typed with Illumina "Immunochip".
 **TODO: what array is this exactly? [Infinium ImmunoArray-24 v2.0 BeadChip (pdf)](https://www.illumina.com/content/dam/illumina-marketing/documents/products/product_information_sheets/infinium-human-immunoarray-24-product-info-sheet-370-2015-002.pdf) is not exactly what is [referred to](https://www.ncbi.nlm.nih.gov/pubmed/21345260) in the paper**
-The UK dataset is also typed for copy number at 17 KIR loci. Therefore the method can not be used to type allelic variation (e.g. KIR2DL1*001 vs KIR2DL1*002). 
+The UK dataset is also typed for copy number at 17 KIR loci. Therefore the method can not be used to type allelic variation (e.g. KIR2DL1\*001 vs KIR2DL1\*002). 
 
 ## Performance of KIR\*IMP for different Illumina SNP arrays
 
@@ -18,6 +18,13 @@ Hence, many of the alternative arrays are not very good for individual KIR CNV p
 
 # Imputing HLA type
 
-Several HLA type imputation methods exist. 
+Several HLA type imputation methods exist. e.g. [HLA\*IMP](https://oxfordhla.well.ox.ac.uk/hla/) and [HLA\*IMP:02](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002877).
+HLA\*IMP:02 uses a "haplotype graph" to infer posterior probabilities of HLA alleles (that can then be used for calling). In fact, with some hacking, HLA\*IMP can also be used to infer KIR type.
+HLA\*IMP:02 was trained using "Illumina 1.2M" and "Affymetrix Genome-Wide Human SNP Array 6.0" chips.
+
+Other popular methods are [SNP2HLA](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0064683) and
+[HIBAG](http://www.nature.com/tpj/journal/v14/n2/full/tpj201318a.html).
+HIBAG was trained on SNPs "common to the Illumina 660K platforms".
 
 
+![SNPs in the Global Screening Array](https://github.com/chvandorp/cmv-genetics/blob/master/illumina-GSA-HLA-KIR-SNPs.png)
